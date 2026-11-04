@@ -72,14 +72,16 @@
         並びは新しい順。10件ごとにページャー。
       記事が1件でも入ったら、下の「N4 0件のとき」を外し、トップにはお知らせを置かない（04b）。
     -->
-    <!-- N4 0件のとき -->
-    <div class="empty empty--text reveal" style="display:block">
-      <p class="lead" style="margin-top:0">お知らせはまだありません。施工実績や採用情報を更新したときに、ここでお知らせします。</p>
-      <div class="btn-row" style="margin-top:28px">
-        <a class="btn btn--y" href="../recruit/index.html">採用情報を見る<svg class="ar" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-        <a class="btn btn--o" href="../works/index.html">施工実績を見る<svg class="ar" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-      </div>
-    </div>
+<!-- 現サイト https://sugiyama-gumi.com/ のお知らせ1件（2026-07-23「ホームページができました」）の再掲。
+     新サイト公開時に、新サイト公開のお知らせに差し替える前提。記事ページは無いのでリンクなしの行にしている。
+     0件に戻すときは、src-v2c/pages/news.html の「N4 0件のとき」のブロックを戻す -->
+<div class="news__list reveal">
+  <div class="news__item news__item--plain"><time datetime="2026-07-23">2026.07.23</time><span class="cat cat--n">お知らせ</span><p>ホームページができました</p></div>
+</div>
+<div class="btn-row" style="margin-top:40px">
+  <a class="btn btn--y" href="../recruit/index.html">採用情報を見る<svg class="ar" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+  <a class="btn btn--o" href="../works/index.html">施工実績を見る<svg class="ar" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+</div>
   </div>
 </section>
 </main>

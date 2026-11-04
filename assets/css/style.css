@@ -1175,3 +1175,12 @@ select.input{appearance:none;-webkit-appearance:none;padding-right:44px;cursor:p
 }
 /* 確認後の直し（v2・1回目）：スマホのトップで2択ボタンの下端を 603px より上に収める */
 @media (max-width:900px){ .choice{min-height:54px;padding-block:6px} .fv__lead{margin-top:8px} }
+
+/* 杉山組のコンセプト（現サイトの文章。段落ごとに行の帯を並べる） */
+.concept .rv-lines+.rv-lines{margin-top:30px}
+@media (max-width:767px){.concept .rv-lines+.rv-lines{margin-top:22px}}
+/* お知らせ：記事ページの無い行（リンクなし。矢印を出さない） */
+.news__item--plain{padding-right:40px}
+.news__item--plain::after{display:none}
+.news__item--plain:hover{background:#fff}
+.news__item time{font-family:var(--en);font-weight:600}
