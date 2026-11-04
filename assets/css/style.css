@@ -1184,3 +1184,64 @@ select.input{appearance:none;-webkit-appearance:none;padding-right:44px;cursor:p
 .news__item--plain::after{display:none}
 .news__item--plain:hover{background:#fff}
 .news__item time{font-family:var(--en);font-weight:600}
+
+/* ==== 実写真と写真風イメージ（2026-11-04 差し替え） ==== */
+/* 写真風のイメージ（生成）：右下に「写真はイメージです」を重ねる。画像そのものには文字を入れない */
+.imgx{position:relative;display:block;width:100%;height:100%}
+.imgx>img{display:block;width:100%;height:100%;object-fit:cover}
+.imgx__l{position:absolute;right:10px;bottom:10px;z-index:1;padding:3px 8px;border-radius:4px;background:rgba(17,17,17,.62);color:#fff;font-size:11px;font-weight:500;line-height:1.4;letter-spacing:.04em;white-space:nowrap;pointer-events:none}
+.skewframe__clip .imgx__l{bottom:calc(7.7% + 10px);right:16px}
+.day6__ph .imgx__l,.kp--1 .imgx__l{right:4px;bottom:4px;padding:1px 4px;font-size:9px;border-radius:3px}
+.skewframe__clip .imgx{height:100%}
+.skewframe__clip .imgx>img{object-position:50% 40%}
+/* 実写真 */
+img.ph{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border:2px solid var(--ink);border-radius:18px;background:#fff}
+.ph-fig img.ph{aspect-ratio:3/2}
+.ph-fig figcaption{font-size:14px;color:var(--gray);margin-top:8px}
+.safety5__ph img.ph{aspect-ratio:4/3}
+.greet img.ph{aspect-ratio:3/4;max-width:300px}
+.fam__photos img.ph{aspect-ratio:3/2}
+.ph32,.ph43{display:block;overflow:hidden;border:2px solid var(--ink);border-radius:18px;background:#fff}
+.ph32{aspect-ratio:3/2}
+.ph43{aspect-ratio:4/3}
+.pol__photo img.ph{aspect-ratio:3/2;border-radius:24px}
+span.pol__ill,span.ill{display:block;overflow:hidden;aspect-ratio:3/2}
+.svc__photo .imgx>img{transition:scale .6s}
+.svc__item:hover .svc__photo .imgx>img{scale:1.04}
+.rec__ph .imgx{height:100%}
+.flow-img .imgx>img{border:2px solid var(--ink);border-radius:18px;aspect-ratio:3/2;height:auto}
+/* 仕事・1日の流れのコマ（イラストのコマ割りを写真に） */
+.kp{display:block;width:100%;object-fit:cover;overflow:hidden;border-radius:14px;background:#fff}
+.kp--45{aspect-ratio:4/5}
+.kp--1{aspect-ratio:1}
+.day6 .kp{width:160px;margin:0 auto 12px;border:1.5px solid var(--ink);border-radius:12px}
+/* 施工実績カード（トップ） */
+.wcard__ph{display:block;width:100%;height:300px;object-fit:cover;border:2px solid var(--ink);border-radius:24px;background:#fff}
+.works__list{flex-wrap:wrap;justify-content:center;padding-left:0;padding-inline:20px;gap:32px}
+.wcard{flex:0 1 380px}
+.wcard__body h3 a{color:inherit;text-decoration:none}
+.wcard__body h3 a:hover{text-decoration:underline}
+/* 施工実績カード（/works/・/service/） */
+.wlist{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.wlist .work{display:flex;flex-direction:column;align-items:flex-start;gap:8px;background:#fff;border:2px solid var(--ink);border-radius:18px;padding:16px 16px 20px}
+.wlist .work__ph{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:12px;margin-bottom:6px}
+.wlist .work h2,.wlist .work h3{font-size:19px;font-weight:900;line-height:1.45;margin:0}
+.wlist .work h2 a,.wlist .work h3 a{color:inherit;text-decoration:none}
+.wlist .work h2 a:hover,.wlist .work h3 a:hover{text-decoration:underline}
+.wlist .work dl{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;font-size:14px;line-height:1.6}
+.wlist .work dt{color:var(--blue);font-weight:700;white-space:nowrap}
+.wlist .work__pt{font-size:14px;line-height:1.6}
+.wlist .work .tlink{margin-top:auto}
+.wlist+.btn-row{margin-top:32px}
+.wphotos img.ph{aspect-ratio:auto}
+@media (max-width:1180px){
+  .wlist{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:900px){
+  .wlist{grid-template-columns:minmax(0,1fr);gap:20px}
+  .works__list{flex-direction:column;align-items:stretch;padding-inline:0;gap:20px}
+  .wcard{flex:none}
+  .wcard__ph{height:210px;border-radius:18px}
+  .day6 .kp{width:96px;margin:0}
+  .day6__ph .imgx__l{font-size:8px;padding:1px 3px}
+}

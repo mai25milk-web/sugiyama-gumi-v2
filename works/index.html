@@ -65,31 +65,49 @@
 
 <section class="sec bg-white">
   <div class="wrap">
-    <!--
-      W2 建物の種類で切り替える（タブ）：各種類に2件そろうまではタブを出さない。中身が0件のタブは作らない。
-        タブの見出し：すべて／[要確認: B7 対応する建物の種類]
-      W3 実績カード（1件分の型）：トップ⑤と同じ .wcard（または .work）を使う。並びは新しい順。10件を超えたらページャー。
-        写真（組立後の全景1枚。実写真が無い実績はカードにしない）
-        バッジ：[要確認: B7 建物の種類]
-        h2：[要確認: B11 市町名] [要確認: B7 建物の種類] の足場工事
-        工事エリア：[要確認: B11 市町名]／建物・現場：[要確認: B7 建物の種類・階数]／施工内容：[要確認: B7 足場の種類]／施工時期：[要確認: B11]
-        工夫した点（30字以内の1行）：[要確認: B11 その現場で工夫したこと]
-        ボタン：この実績を詳しく見る（→ /works/<スラッグ>/）
-      実績が1件でも入ったら、下の「W4 0件のとき」を外す。
-    -->
-    <!-- W4 0件のとき -->
-    <div class="empty reveal">
-      <!-- 撮影メモ P3〜P5：組み上がった足場の全景。建物の正面から斜め45度、足場全体が1枚に収まる距離。表札・住所・施主名・近隣の家の窓の中が写らない向き。晴れ・日中。掲載の了承が取れた現場だけ（B11）。4:3 -->
-      <div class="photo photo--43"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7.5h4l2-3h6l2 3h4v12H3z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><circle cx="12" cy="13" r="3.8" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><b>写真準備中</b><small>写真は準備ができしだい掲載します。</small></div>
-      <div>
-        <h2 class="h2">施工実績は準備中です</h2>
-        <p class="lead">写真がそろいしだい、1件ずつ掲載します。</p>
-        <p style="margin-top:8px">対応できる足場と現場の種類は、事業内容のページでご確認いただけます。</p>
-        <div class="btn-row" style="margin-top:28px">
-          <a class="btn btn--o" href="../service/index.html">対応できる工事を見る<svg class="ar" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-          <a class="btn btn--b" href="../contact/index.html">工事の相談をする<svg class="ar" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-        </div>
-      </div>
+    <!-- W3 実績カード（新しい順）。写真は杉山組の現サイト（WordPress）の実写真。撮影データ（位置情報など）は消してある。
+         写真から分かること（建物・施工内容）は確定、市町名・施工時期・工夫した点は「仮」。
+         W2 のタブ（建物の種類）は、各種類に2件そろうまで出さない -->
+    <div class="wlist">
+<article class="work reveal">
+  <img class="work__ph" src="../assets/img/live-2279.jpg" alt="青いメッシュシートと防音シートで囲った中高層の建物の外部足場。奥にタワークレーン（杉山組の現場）" width="1536" height="1152" loading="lazy">
+  <span class="badge">中高層の建物</span>
+  <h2><a href="../works/midrise-01/index.html">中高層の建物の外部足場</a></h2>
+  <dl>
+    <dt>工事エリア</dt><dd><span class="kari">静岡県内<span class="kari__b">仮</span></span></dd>
+    <dt>建物・現場</dt><dd>中高層の建物（タワークレーンを使う規模の工事）</dd>
+    <dt>施工内容</dt><dd>外部足場（防音シート・メッシュシートで囲い、防護棚（朝顔）を取り付け）</dd>
+    <dt>施工時期</dt><dd><span class="kari">20XX年6月<span class="kari__b">仮</span></span></dd>
+  </dl>
+  <p class="work__pt">工夫した点：<span class="kari">防護棚を張り出し、落下物が隣の敷地に届かないようにした<span class="kari__b">仮</span></span></p>
+  <a class="tlink" href="../works/midrise-01/index.html">この実績を詳しく見る<svg class="ar" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+</article>
+<article class="work reveal">
+  <img class="work__ph" src="../assets/img/live-1482.jpg" alt="マンションにはさまれた中高層の建物を、グレーのシートと防護棚で囲った外部足場（杉山組の現場）" width="1536" height="1152" loading="lazy">
+  <span class="badge">中高層の建物</span>
+  <h2><a href="../works/midrise-02/index.html">マンション街の中高層の建物の外部足場</a></h2>
+  <dl>
+    <dt>工事エリア</dt><dd><span class="kari">静岡県内<span class="kari__b">仮</span></span></dd>
+    <dt>建物・現場</dt><dd>マンションが建ち並ぶ街なかの中高層の建物</dd>
+    <dt>施工内容</dt><dd>外部足場（グレーのシートで囲い、防護棚を取り付け）</dd>
+    <dt>施工時期</dt><dd><span class="kari">20XX年10月<span class="kari__b">仮</span></span></dd>
+  </dl>
+  <p class="work__pt">工夫した点：<span class="kari">電線との距離を確かめて、防護棚の向きと高さを決めた<span class="kari__b">仮</span></span></p>
+  <a class="tlink" href="../works/midrise-02/index.html">この実績を詳しく見る<svg class="ar" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+</article>
+<article class="work reveal">
+  <img class="work__ph" src="../assets/img/live-2273.jpg" alt="並木の幹ごしに見上げた、シートで全面を囲った中高層の建物の外部足場（杉山組の現場）" width="1536" height="1010" loading="lazy">
+  <span class="badge">中高層の建物</span>
+  <h2><a href="../works/midrise-03/index.html">並木道沿いの中高層の建物の外部足場</a></h2>
+  <dl>
+    <dt>工事エリア</dt><dd><span class="kari">静岡県内<span class="kari__b">仮</span></span></dd>
+    <dt>建物・現場</dt><dd>並木のある通りに面した中高層の建物</dd>
+    <dt>施工内容</dt><dd>外部足場（シートで全面を囲い、防護棚を取り付け）</dd>
+    <dt>施工時期</dt><dd><span class="kari">20XX年7月<span class="kari__b">仮</span></span></dd>
+  </dl>
+  <p class="work__pt">工夫した点：<span class="kari">並木の枝を傷めないよう、シートと部材の位置を合わせた<span class="kari__b">仮</span></span></p>
+  <a class="tlink" href="../works/midrise-03/index.html">この実績を詳しく見る<svg class="ar" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+</article>
     </div>
   </div>
 </section>
