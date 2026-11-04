@@ -7,11 +7,11 @@
 
   /* ---------- 下書きの帯（<html data-stage="draft"> のときだけ。公開前の確認用） ---------- */
   if (html.getAttribute('data-stage') === 'draft') {
-    var must = d.querySelectorAll('.tbc:not(.tbc--hide), .tbcf:not(.tbcf--hide)').length;
-    var hide = d.querySelectorAll('.tbc--hide, .tbcf--hide').length;
+    var kari = d.querySelectorAll('.kari, .karif').length;
+    var tbc = d.querySelectorAll('.tbc, .tbcf').length;
     var bar = d.createElement('div');
     bar.className = 'draftbar';
-    bar.textContent = '下書き：要確認 必須 ' + must + ' か所／非表示候補 ' + hide + ' か所';
+    bar.textContent = '下書き：「仮」の情報 ' + kari + ' か所（本物の値に差し替えるまで公開しない）' + (tbc ? '／要確認 ' + tbc + ' か所' : '');
     d.body.insertBefore(bar, d.body.firstChild);
   }
 

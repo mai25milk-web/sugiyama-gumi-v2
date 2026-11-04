@@ -62,7 +62,7 @@
       <div>
         <!-- h1・title は 02c の表（「応募・職場見学のお申し込み」）。04b の h1 は「採用エントリー」（2行目：応募・職場見学・質問） -->
         <h1 class="phead__h1 phead__h1--s fv-in" style="--d:0s">応募・職場見学のお申し込み</h1>
-        <p class="lead fv-in" style="--d:.08s">応募するか決めていなくても大丈夫です。見学だけ、質問だけでも送れます。入力は数項目、履歴書はまだいりません。<span class="tbc"><span class="tbc__i" aria-hidden="true">!</span>要確認：履歴書の扱い</span></p>
+        <p class="lead fv-in" style="--d:.08s">応募するか決めていなくても大丈夫です。見学だけ、質問だけでも送れます。入力は数項目、履歴書はまだいりません。<span class="kari">見学だけなら履歴書は不要です<span class="kari__b">仮</span></span></p>
         <a class="phead__tel fv-in" style="--d:.16s" href="tel:0547-35-0477" aria-label="電話でもエントリーできます。杉山組に電話する（0547-35-0477）"><span>電話でもエントリーできます。</span><span class="en"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z" fill="currentColor"/></svg>0547-35-0477</span><small>（受付 8:00〜17:00）</small></a>
       </div>
       <div class="phead__art fv-in" style="--d:.2s">
@@ -117,7 +117,7 @@
       </div>
 
       <fieldset class="field" data-field="contact" aria-describedby="e-contact">
-        <legend class="field__l">連絡の方法 <span class="req">必須</span> <span class="tbc"><span class="tbc__i" aria-hidden="true">!</span>要確認：選択肢。LINEを使うなら追加</span></legend>
+        <legend class="field__l">連絡の方法 <span class="req">必須</span> <span class="kari">電話・SMSのどちらか<span class="kari__b">仮</span></span></legend>
         <div class="opts opts--row">
           <label class="opt-card opt-card--radio"><input type="radio" name="contact" value="電話" required><span class="opt-card__m" aria-hidden="true"></span>電話</label>
           <label class="opt-card opt-card--radio"><input type="radio" name="contact" value="SMS"><span class="opt-card__m" aria-hidden="true"></span>SMS</label>
@@ -143,7 +143,7 @@
       <!-- ご用件で「職場見学をしたい」を選んだときだけ表示（JS が動かないときは常に表示） -->
       <div class="field js-visit-only">
         <label class="field__l" for="f-visitdate">見学の希望日 <span class="opt">任意</span></label>
-        <p class="field__hint" id="h-visitdate">来られる日や曜日があればお書きください。こちらから相談して決めます。<span class="tbc"><span class="tbc__i" aria-hidden="true">!</span>要確認：見学できる曜日・時間</span></p>
+        <p class="field__hint" id="h-visitdate">来られる日や曜日があればお書きください。こちらから相談して決めます。<span class="kari">見学は平日 9:00〜16:00、1時間ほど<span class="kari__b">仮</span></span></p>
         <input class="input" id="f-visitdate" name="visitdate" type="text" placeholder="土曜の午前なら行けます" aria-describedby="h-visitdate">
       </div>
 
@@ -164,7 +164,7 @@
       <div class="form__submit">
         <button class="btn btn--y js-submit" type="submit"><span class="js-submit-label">この内容で杉山組に送る</span><svg class="ar" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
       </div>
-      <p class="form__after">送信のあと、<span class="tbc"><span class="tbc__i" aria-hidden="true">!</span>要確認：日数</span> 以内に杉山組から連絡します。</p>
+      <p class="form__after">送信のあと、<span class="kari">3営業日<span class="kari__b">仮</span></span> 以内に杉山組から連絡します。</p>
     </form>
   </div>
 </section>
@@ -175,7 +175,7 @@
     <div class="ft__info">
       <p class="ft__logo"><small>有限会社</small>杉山組</p>
       <p>〒427-0015 静岡県島田市高島町1-25<br>TEL <a href="tel:0547-35-0477">0547-35-0477</a>（受付 8:00〜17:00）<br>tobi-sugiyama@office.tnc.ne.jp</p>
-      <p>建設業許可：<span class="tbc"><span class="tbc__i" aria-hidden="true">!</span>要確認 A1</span></p>
+      <p>建設業許可：<span class="kari">静岡県知事許可（般-00）第00000号（とび・土工工事業）<span class="kari__b">仮</span></span></p>
     </div>
     <nav class="ft__nav" aria-label="フッターメニュー">
       <div class="ft__col"><p class="ft__h">取引先の方へ</p><a href="../../about/index.html">杉山組を知る</a><a href="../../service/index.html">事業内容</a><a href="../../service/index.html#check">ご依頼の前に確認いただける情報</a><a href="../../works/index.html">施工実績</a><a href="../../company/index.html">会社概要・アクセス</a><a href="../../contact/index.html">工事のご相談・お見積り</a></div>

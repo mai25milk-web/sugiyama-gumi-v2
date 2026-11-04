@@ -157,6 +157,14 @@ html.is-locked,html.is-locked body{overflow:hidden}
 .tbcf::after{content:attr(data-tag);position:absolute;top:-16px;right:8px;z-index:3;background:var(--tbc-bg);color:var(--tbc);border:1.5px solid var(--tbc);font-size:12px;font-weight:700;line-height:1.4;padding:2px 8px;border-radius:4px;max-width:calc(100% - 16px)}
 .tbcf--hide{outline-style:dashed}
 .tbcf--hide::after{background:#fff;border-style:dashed;content:attr(data-tag) "（未確定なら非表示）"}
+/* 「仮」の値（kari-values.md の仮の値。本物の値が決まるまでの仮置き。--release は1つでも残ると止まる）
+   ・値は本文と同じ見た目で読ませ、薄いマゼンタの点線下線と小さな「仮」バッジで、本物の情報と区別する */
+.kari{color:inherit;background:rgba(176,64,127,.07);text-decoration:underline dotted rgba(176,64,127,.7);text-decoration-thickness:1.5px;text-underline-offset:.28em;-webkit-box-decoration-break:clone;box-decoration-break:clone;border-radius:2px;padding:0 1px}
+.kari__b{display:inline-block;margin:0 0 0 4px;padding:0 5px;border-radius:3px;background:#B0407F;color:#fff;font-family:var(--ja);font-size:10px;font-weight:700;line-height:1.6;letter-spacing:0;vertical-align:.25em;text-decoration:none;-webkit-text-stroke:0;white-space:nowrap}
+.num__v .kari__b,.amt .kari__b{font-size:11px;vertical-align:.9em}
+.kari__n{display:inline-block;margin-left:4px;font-size:.78em;font-weight:500;color:#8E3A6B;text-decoration:none}
+.karif{position:relative;outline:1.5px dashed rgba(176,64,127,.55);outline-offset:6px;border-radius:14px}
+.karif::after{content:"仮｜" attr(data-kari);position:absolute;top:-17px;right:8px;z-index:3;background:#fff;color:#8E3A6B;border:1px solid rgba(176,64,127,.6);font-size:11px;font-weight:700;line-height:1.5;padding:1px 8px;border-radius:4px;max-width:calc(100% - 16px)}
 
 /* 写真準備中の枠（実写真が届くまで。イラストで代用しない） */
 .photo{position:relative;aspect-ratio:3/2;background:#DCDCDC repeating-linear-gradient(45deg,#CDCDCD 0 2px,transparent 2px 12px);border:2px dashed #767676;border-radius:24px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:16px;gap:4px;color:var(--ink)}
@@ -270,7 +278,7 @@ html.is-locked,html.is-locked body{overflow:hidden}
 /* 数字で見る杉山組（/a/ に無い部品：白い箱＋袋文字の数字の代わりに Outfit） */
 .nums{display:grid;grid-template-columns:repeat(5,1fr);gap:20px}
 .num{position:relative;background:#fff;border:2px solid var(--ink);border-radius:14px;padding:22px 20px 20px}
-.num.tbcf{padding-top:40px}
+.num.tbcf,.num.karif{padding-top:40px}
 .num__l{font-size:14px;font-weight:700;color:var(--blue)}
 .num__v{font-family:var(--en);font-weight:700;font-size:48px;line-height:1;min-height:48px;display:flex;align-items:center;flex-wrap:wrap;margin:12px 0 8px}
 .u{font-family:var(--ja);font-weight:700;font-size:16px;margin:0 4px;align-self:flex-end}
