@@ -1268,3 +1268,23 @@ span.pol__ill,span.ill{display:block;overflow:hidden;aspect-ratio:3/2}
 .nums--4 .num:last-child .num__v{font-family:var(--ja);font-size:26px;line-height:1.35;flex-wrap:wrap;min-height:auto}
 @media (max-width:900px){.nums--4{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.nums--4 .num:last-child .num__v{font-size:20px}}
 .nums--4 .num:nth-child(2) .num__v .kari,.nums--4 .num:nth-child(3) .num__v .kari{white-space:nowrap}
+/* 2026-12-07b 数字カード：値を1行・同じ高さにそろえる */
+.nums--4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.nums--4 .num__v{flex-wrap:nowrap;align-items:baseline;white-space:nowrap;font-size:44px;min-height:auto;margin:20px 0 4px}
+.nums--4 .num:last-child .num__v{font-family:var(--en);font-size:44px;line-height:1;flex-wrap:nowrap}
+.nums--4 .num__v .kari{background:none;text-decoration:none;padding:0;white-space:nowrap}
+.nums--4 .num__v .u{align-self:auto}
+.nums--4 .num__v .u--ja{font-size:22px;margin:0 2px 0 0}
+@media (max-width:900px){
+  .nums--4{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .nums--4 .num:first-child,.nums--4 .num:last-child{grid-column:1/-1}
+  .nums--4 .num__v,.nums--4 .num:last-child .num__v{font-size:34px;margin-top:12px}
+  .nums--4 .num__v .u--ja{font-size:18px}
+}
+/* 2026-12-07b 事業内容：縦の見出しの長さで写真が下に押されて左が空くのを防ぐ */
+@media (min-width:901px){.svc__head{margin-bottom:-240px;pointer-events:none}.svc__head a{pointer-events:auto}.svc__orn1{right:440px;top:-40px}}
+/* 2026-12-07b 数字カード：本文の列が狭いので常に2×2 */
+.nums--4{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.nums--4 .num__v,.nums--4 .num:last-child .num__v{font-size:40px}
+@media (max-width:900px){.nums--4 .num__v,.nums--4 .num:last-child .num__v{font-size:34px}}
+@media (max-width:900px){.svc__head br{display:none}}
