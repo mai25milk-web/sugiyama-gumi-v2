@@ -12,7 +12,7 @@
 :root{
   --bg:#F4F4F4; --ink:#1A1A1A; --blue:#1F6FB5; --blue-d:#185A94; --blue2:#5B9BD5; --pale:#CFE6F7; --yel:#F2C200; --wh:#fff; --gray:#5F5F5F; --line:#C9C9C9;
   --tbc:#A0137A; --tbc-bg:#FCE8F6; --err:#C8102E; --err-bg:#FFE9EC;
-  --ja:"Zen Kaku Gothic New","Hiragino Sans","Yu Gothic",sans-serif; --en:"Outfit","Zen Kaku Gothic New",sans-serif;
+  --body:"Noto Sans JP","Hiragino Sans","Yu Gothic",sans-serif;--ja:"Zen Kaku Gothic New","Hiragino Sans","Yu Gothic",sans-serif; --en:"Outfit","Zen Kaku Gothic New",sans-serif;
   --u:min(1px, calc(100vw / 1440));
   --hd:108px; --draft:0px;
   --ease:cubic-bezier(.215,.61,.355,1);
@@ -20,7 +20,8 @@
 html[data-stage="draft"]{--draft:28px}
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:calc(110px + var(--draft));overflow-x:clip;-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--ja);font-weight:400;line-height:1.8;-webkit-font-smoothing:antialiased;overflow-x:clip;padding-top:var(--draft);line-break:strict;word-break:auto-phrase}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-weight:400;line-height:1.8;-webkit-font-smoothing:antialiased;overflow-x:clip;padding-top:var(--draft);line-break:strict;word-break:auto-phrase}
+h1,h2,h3,h4,dt,th,button,summary,label,.h2,.h3,.boxh,.vbox,.hd,.drawer,.btn,.tlink,.arrow-link,.num__l,.chips,.crumb,.cat,.tag,.law,.ft__nav,.cards3__n,.fv__catch,.phead__h1,.rfv__catch,.job-key,.amt,.qa,.st__n,.flow__n,.kari__b,.tbc{font-family:var(--ja)}
 img{display:block;max-width:100%;height:auto}
 a{color:inherit;text-decoration:none}
 h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0;padding:0}
@@ -42,7 +43,7 @@ br.sp{display:none}
 .draftbar{position:fixed;inset:0 0 auto;z-index:90;height:28px;display:flex;align-items:center;justify-content:center;background:var(--tbc);color:#fff;font-size:13px;font-weight:700;letter-spacing:.04em;white-space:nowrap;overflow:hidden;padding:0 8px}
 
 /* 共通のあしらい（/a/） */
-.hl{display:table;background:var(--wh);padding:0 8px;margin:0 0 calc(46px - 1.42em) -8px;font-weight:500;letter-spacing:.06em;line-height:1.42}
+.hl{display:table;background:none;padding:0;margin:0 0 calc(46px - 1.42em) 0;font-weight:400;letter-spacing:.06em;line-height:1.42}
 .hl+.hl{margin-top:calc(46px - 1.42em)}
 .vbox{writing-mode:vertical-rl;display:inline-block;background:var(--wh);border:2px solid var(--ink);border-radius:4px;padding:.35em .25em;font-size:46px;font-weight:900;line-height:1.1;letter-spacing:.12em}
 .boxh{display:table;background:var(--wh);border:2px solid var(--ink);border-radius:4px;padding:.12em .35em;font-size:34px;font-weight:900;letter-spacing:.06em;line-height:1.35}
@@ -1258,3 +1259,12 @@ span.pol__ill,span.ill{display:block;overflow:hidden;aspect-ratio:3/2}
   .why__ph img{height:auto;aspect-ratio:4/3}
   .why .more{margin-top:24px}
 }
+
+/* 2026-12-07 白い帯をなくした分の調整 */
+.fv__lead .hl{margin-left:0;padding:0}
+.msg__history{font-weight:400}
+.nums--4{grid-template-columns:minmax(0,1.4fr) minmax(0,1fr) minmax(0,1fr) minmax(0,1.6fr)}
+.nums--4 .num:nth-child(2) .num__v,.nums--4 .num:nth-child(3) .num__v{flex-wrap:nowrap}
+.nums--4 .num:last-child .num__v{font-family:var(--ja);font-size:26px;line-height:1.35;flex-wrap:wrap;min-height:auto}
+@media (max-width:900px){.nums--4{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.nums--4 .num:last-child .num__v{font-size:20px}}
+.nums--4 .num:nth-child(2) .num__v .kari,.nums--4 .num:nth-child(3) .num__v .kari{white-space:nowrap}
