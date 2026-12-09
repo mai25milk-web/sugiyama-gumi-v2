@@ -1483,3 +1483,11 @@ span.pol__ill,span.ill{display:block;overflow:hidden;aspect-ratio:3/2}
   .pg-biz2 .h2{font-size:21px}
 }
 @media (max-width:900px){.pg-biz2 .tbl th{width:auto;padding:10px 12px;border-bottom:0}}
+/* 2026-12-09m スマホのFVは文字を減らす：ボタン上の小見出し・ボタンの補足・リードの2文目を出さない。ボタンに重なる雲とパイプも外す */
+@media (max-width:900px){
+  .fv--top .choice__k,.fv--top .choice__s{display:none}
+  .fv--top .fv__lead .hl+.hl{display:none}
+  .fv--top .fv__cloud--2,.fv--top .fv__cloud--3,.fv--top .fv__orn--2{display:none}
+  .fv--top .choices{gap:10px}
+}
+@media (max-width:900px){.fv--top .fv__stage{height:calc(72px + 150 * var(--u) + 340px)}}
