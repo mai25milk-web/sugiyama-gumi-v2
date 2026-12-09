@@ -1320,3 +1320,7 @@ span.pol__ill,span.ill{display:block;overflow:hidden;aspect-ratio:3/2}
   .fv__orn--4{left:92%;top:auto;bottom:10px;width:calc(70 * var(--u))}
 }
 @media (min-width:901px) and (max-width:1180px){.choice__s{display:none}.choice{min-height:60px}}
+/* 2026-12-09d 四角を減らす：枠はキャッチとボタンだけ。会社名・説明・ボタン上の小見出しは枠なし */
+.fv__h1{background:none;border:0;padding:0;color:var(--blue)}
+.fv__lead{background:none;border:0;padding:0;width:auto}
+.choice__k{background:none;border:0;padding:0;font-size:13px}
