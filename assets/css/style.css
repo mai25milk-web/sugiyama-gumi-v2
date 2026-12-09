@@ -1497,3 +1497,20 @@ span.pol__ill,span.ill{display:block;overflow:hidden;aspect-ratio:3/2}
 /* 2026-12-09o スマホのページ見出しの「相談・電話」ボタンは、画面下の固定ボタンと同じなので出さない（固定ボタンのないお問い合わせだけ残す） */
 @media (max-width:900px){body:not(.no-fixbar) .phead .btn-row{display:none}}
 @media (max-width:900px){.rfv--photo .btn-row .btn--o,.rfv--photo .kengaku{display:none}}
+/* 2026-12-09p スマホだけ：①長い文は最初だけ見せて「続きを読む」で開く（data-fold）③飾りの英字・飾りの絵を小さく・少なく */
+.fold-btn{display:none}
+@media (max-width:900px){
+  [data-fold]:not(.is-open){position:relative;max-height:var(--fold,120px);overflow:hidden;-webkit-mask-image:linear-gradient(#000 60%,transparent);mask-image:linear-gradient(#000 60%,transparent)}
+  .pol__list[data-fold]:not(.is-open){max-height:none;overflow:visible;-webkit-mask-image:none;mask-image:none}
+  .pol__list[data-fold]:not(.is-open) li>p{display:none}
+  .fold-btn{display:inline-flex;align-items:center;gap:6px;margin-top:12px;padding:8px 16px;border:2px solid var(--ink);border-radius:999px;background:#fff;color:var(--ink);font:700 14px/1.2 var(--ja,sans-serif)}
+  .fold-btn::after{content:"";width:7px;height:7px;border:solid currentColor;border-width:0 2px 2px 0;transform:translateY(-2px) rotate(45deg)}
+  .fold-btn[aria-expanded="true"]::after{transform:translateY(2px) rotate(-135deg)}
+  /* 飾りの英字は小さく、くり返しの英字は出さない */
+  .outline,.label{font-size:32px!important;-webkit-text-stroke-width:1px!important;margin-bottom:4px}
+  .svc__en{display:none}
+  .phead .bigen,.rfv .bigen:not(.rfv--photo .bigen){font-size:40px!important;-webkit-text-stroke-width:1px!important}
+  /* 飾りの絵（工具・コーンなど）はファーストビュー以外は出さない */
+  .orn:not(.fv__orn){display:none!important}
+}
+@media (max-width:900px){.pol__list+.fold-btn{display:flex;width:max-content;margin:44px auto 0}}

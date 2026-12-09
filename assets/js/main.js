@@ -265,3 +265,20 @@ function initEntryType(f) {
 
   function toHalf(s) { return s.replace(/[０-９]/g, function (c) { return String.fromCharCode(c.charCodeAt(0) - 0xFEE0); }); }
 })();
+
+/* 2026-12-09p スマホだけ：data-fold の要素に「続きを読む」ボタンを付ける */
+(function () {
+  var els = document.querySelectorAll('[data-fold]');
+  els.forEach(function (el) {
+    var b = document.createElement('button');
+    b.type = 'button'; b.className = 'fold-btn'; b.setAttribute('aria-expanded', 'false');
+    var label = el.getAttribute('data-fold') || '続きを読む';
+    b.textContent = label;
+    b.addEventListener('click', function () {
+      var open = el.classList.toggle('is-open');
+      b.setAttribute('aria-expanded', open ? 'true' : 'false');
+      b.textContent = open ? '閉じる' : label;
+    });
+    el.insertAdjacentElement('afterend', b);
+  });
+})();
