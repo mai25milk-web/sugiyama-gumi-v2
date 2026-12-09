@@ -1531,3 +1531,4 @@ span.pol__ill,span.ill{display:block;overflow:hidden;aspect-ratio:3/2}
   .pol__rows p{font-size:14px;margin-top:6px}
 }
 .pol__rows{border-top:0}.pol__rows li:nth-child(-n+2){border-top:1px solid var(--line)}@media (max-width:900px){.pol__rows li:nth-child(2){border-top:0}}
+.js-work-only[hidden]{display:none!important}

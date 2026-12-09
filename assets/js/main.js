@@ -87,8 +87,9 @@
     byType.forEach(function (el) { el.hidden = el.getAttribute('data-type') !== t; });
   }
   var contact = d.querySelector('.js-contact');
+  if (contact) initContactType(contact);
   if (contact) initForm(contact, contactRules(contact), {
-    label: 'この内容で見積りを依頼する', sending: '送信しています。そのままお待ちください。', requiredMark: '要入力',
+    label: 'この内容で送信する', sending: '送信しています。そのままお待ちください。', requiredMark: '要入力',
     summary: function () { return '入力内容に確認が必要な項目があります。「要入力」と出ている項目をご確認ください。'; }
     // 送信できなかったときの文（送信先が決まったら使う）：
     // 送信できませんでした。通信の状態をご確認のうえ、もう一度お試しください。続く場合は、お電話（0547-35-0477）でご連絡ください。
@@ -155,7 +156,9 @@ function entryRules(f) {
 
   // 工事のご依頼フォーム：必須4項目（お名前・電話番号・ご依頼の種類・現場の所在地）＋同意。文言は 04-copy Q2 のとおり
   function contactRules(f) {
+    var isWork = function () { var c = f.querySelector('[name="type"]:checked'); return !c || c.value === 'work'; };
     return {
+      type: function () { return checked(f, 'type') ? ok() : empty('ご用件を1つ選んでください。'); },
       name: function () { return val(f, 'name').trim() ? ok() : empty('お名前を入力してください。'); },
       tel: function () { return telRule(f, '電話番号を入力してください。', '電話番号は数字で入力してください。ハイフンはあってもなくても大丈夫です。'); },
       email: function () {
@@ -163,8 +166,8 @@ function entryRules(f) {
         if (!v) return wantMail ? empty('メールでの連絡をご希望の場合は、メールアドレスを入力してください。') : ok();
         return emailOk(v) ? ok() : bad('メールアドレスの形が正しくありません。「@」の前後をご確認ください。');
       },
-      kind: function () { return checked(f, 'kind') ? ok() : empty('ご依頼の種類を1つ以上選んでください。'); },
-      site: function () { return val(f, 'site').trim() ? ok() : empty('現場の市町名を入力してください。決まっていない場合は「未定」と入力してください。'); },
+      kind: function () { if (!isWork()) return ok(); return checked(f, 'kind') ? ok() : empty('ご依頼の種類を1つ以上選んでください。'); },
+      site: function () { if (!isWork()) return ok(); return val(f, 'site').trim() ? ok() : empty('現場の市町名を入力してください。決まっていない場合は「未定」と入力してください。'); },
       consent: function () { return checked(f, 'consent') ? ok() : empty('個人情報の取り扱いをご確認のうえ、チェックを入れてください。'); }
     };
   }
@@ -248,8 +251,7 @@ function entryRules(f) {
 function initEntryType(f) {
   var lines = {
     apply: '送ると、杉山組から面接の日を決める連絡が届きます。',
-    visit: '送ると、杉山組から見学の日を決める連絡が届きます。',
-    question: '送ると、杉山組から質問への答えが届きます。応募にはなりません。'
+    visit: '送ると、杉山組から見学の日を決める連絡が届きます。'
   };
   var m = location.search.match(/[?&]type=(visit|question|apply)/);
   if (m) { var r = f.querySelector('[name="type"][value="' + m[1] + '"]'); if (r) r.checked = true; }
@@ -258,6 +260,22 @@ function initEntryType(f) {
     var c = f.querySelector('[name="type"]:checked'), v = c ? c.value : '';
     visitOnly.forEach(function (el) { el.hidden = v !== 'visit'; });
     if (line) { line.hidden = !v; line.textContent = v ? lines[v] : ''; }
+  }
+  f.querySelectorAll('[name="type"]').forEach(function (i) { i.addEventListener('change', sync); });
+  sync();
+}
+
+// お問い合わせのご用件：?type=recruit などで選んだ状態にする。「工事のご依頼」以外では工事の項目を隠す
+function initContactType(f) {
+  var m = location.search.match(/[?&]type=(work|recruit|other)/);
+  if (m) { var r = f.querySelector('[name="type"][value="' + m[1] + '"]'); if (r) r.checked = true; }
+  var only = f.querySelectorAll('.js-work-only');
+  function sync() {
+    var c = f.querySelector('[name="type"]:checked'), work = !c || c.value === 'work';
+    only.forEach(function (el) {
+      el.hidden = !work;
+      if (!work) { el.classList.remove('is-error'); var e = el.querySelector('.err'); if (e) e.textContent = ''; }
+    });
   }
   f.querySelectorAll('[name="type"]').forEach(function (i) { i.addEventListener('change', sync); });
   sync();
