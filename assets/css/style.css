@@ -1379,3 +1379,23 @@ span.pol__ill,span.ill{display:block;overflow:hidden;aspect-ratio:3/2}
 @media (max-width:1180px) and (min-width:901px){.pol__list li:nth-child(n) .pol__tile{font-size:clamp(17px,1.9vw,22px)}}
 @media (max-width:900px){.pol__list li:nth-child(n) .pol__tile{font-size:18px;letter-spacing:.02em;background-size:auto,auto,auto,auto,90% 66%,calc(90% + 4px) calc(66% + 4px),auto}
  .pol__list li:nth-child(n) .pol__tile{background-position:0 0,0 0,0 0,0 0,center,center,0 0}}
+/* 2026-12-09i 採用ページのFV：現場写真を全面に、線文字の RECRUIT ＋「採用情報」 */
+.rfv--photo{background:linear-gradient(90deg,rgba(10,20,35,.82) 0,rgba(10,20,35,.55) 55%,rgba(10,20,35,.15)),url(../img/live-1488.jpg) 60% 40%/cover;color:#fff;padding-top:calc(var(--hd) + 30px)}
+.rfv--photo .rfv__in{grid-template-columns:minmax(0,1fr)}
+.rfv--photo .bigen{position:relative;display:block;left:auto;bottom:auto;max-width:1240px;margin:0 auto;padding:0 20px;font-size:200px;font-weight:500;letter-spacing:.01em;-webkit-text-stroke:2.4px #fff;color:transparent}
+.rfv--photo .crumb{display:none}
+.rfv__ttl{margin-top:18px;font-size:64px;font-weight:900;letter-spacing:.1em;line-height:1.2;color:#fff}
+.rfv__ttl small{display:block;margin-top:14px;font-size:18px;font-weight:700;letter-spacing:.06em}
+.rfv--photo .fv__sub{margin-top:22px;color:#fff}
+.rfv--photo .btn-row{margin-top:30px}
+.rfv--photo .kengaku,.rfv--photo .kengaku a{color:#fff}
+.rfv--photo .chips a{color:var(--ink)}
+@media (max-width:1180px){.rfv--photo .bigen{font-size:15.5vw}}
+@media (max-width:900px){
+  .rfv--photo{background:linear-gradient(180deg,rgba(10,20,35,.6),rgba(10,20,35,.82)),url(../img/live-1488.jpg) 55% 30%/cover;padding-top:calc(var(--hd) + 16px)}
+  .rfv--photo .bigen{font-size:17vw;-webkit-text-stroke-width:1.6px;padding:0 20px}
+  .rfv--photo .rfv__in{grid-template-columns:minmax(0,1fr)}
+  .rfv__ttl{font-size:38px;margin-top:10px;max-width:none}
+  .rfv__ttl small{font-size:14px;margin-top:8px}
+  .rfv--photo .fv__sub{max-width:none}
+}
