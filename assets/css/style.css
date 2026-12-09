@@ -1330,3 +1330,6 @@ span.pol__ill,span.ill{display:block;overflow:hidden;aspect-ratio:3/2}
 .karif{outline:0}
 .karif::after{content:none}
 .num.karif{padding-top:22px}
+/* 2026-12-09f 縦長写真3枚の実績ページ（scaffold-01）：PCは3列 */
+@media (min-width:701px){.wphotos--3{grid-template-columns:repeat(3,1fr);gap:16px}}
+.wphotos--3 img.ph{aspect-ratio:3/4}
