@@ -1558,3 +1558,6 @@ span.pol__ill,span.ill{display:block;overflow:hidden;aspect-ratio:3/2}
 @media (prefers-reduced-motion:reduce){.op{display:none}}
 .op-seen .op{display:none}
 .op.is-gone{display:none}
+/* 2026-12-09x 縦書きの白い箱：環境によって文字が右に寄らないよう、文字を箱の中央に置く・折り返さない */
+.vbox{white-space:nowrap}
+@media (min-width:901px){.msg__vbox{display:inline-flex;flex-direction:column;justify-content:center;align-items:center}}
