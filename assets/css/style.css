@@ -1288,3 +1288,8 @@ span.pol__ill,span.ill{display:block;overflow:hidden;aspect-ratio:3/2}
 .nums--4 .num__v,.nums--4 .num:last-child .num__v{font-size:40px}
 @media (max-width:900px){.nums--4 .num__v,.nums--4 .num:last-child .num__v{font-size:34px}}
 @media (max-width:900px){.svc__head br{display:none}}
+/* 2026-12-09 FVをイラストから実写真に。文章は写真の上でも読めるよう1つの白い箱に（キャッチの箱と同じ線） */
+.fv__frame--1 .fv__clip img{object-position:70% center}
+.fv__frame--3 .fv__clip img{object-position:20% center}
+.fv__lead{width:fit-content;max-width:100%;background:#fff;border:2px solid var(--ink);border-radius:4px;padding:10px 16px;line-height:1.9}
+.fv__lead .hl{display:block;margin:0!important}
