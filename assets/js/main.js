@@ -74,7 +74,7 @@
   if (entry) {
     initEntryType(entry);
     initForm(entry, entryRules(entry), {
-      label: 'この内容で杉山組に送る', sending: '送信しています。そのままお待ちください。', requiredMark: '要入力',
+      label: '送信', sending: '送信しています。そのままお待ちください。', requiredMark: '要入力',
       summary: function () { return '入力内容に確認が必要な項目があります。「要入力」と出ている項目を確かめてください。'; }
       // 送信できなかったときの文（送信先が決まったら使う）：
       // 送信できませんでした。もう一度お試しください。続くときは、電話（0547-35-0477）でご連絡ください。
@@ -89,7 +89,7 @@
   var contact = d.querySelector('.js-contact');
   if (contact) initContactType(contact);
   if (contact) initForm(contact, contactRules(contact), {
-    label: 'この内容で送信する', sending: '送信しています。そのままお待ちください。', requiredMark: '要入力',
+    label: '送信', sending: '送信しています。そのままお待ちください。', requiredMark: '要入力',
     summary: function () { return '入力内容に確認が必要な項目があります。「要入力」と出ている項目をご確認ください。'; }
     // 送信できなかったときの文（送信先が決まったら使う）：
     // 送信できませんでした。通信の状態をご確認のうえ、もう一度お試しください。続く場合は、お電話（0547-35-0477）でご連絡ください。
