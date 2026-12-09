@@ -1324,3 +1324,9 @@ span.pol__ill,span.ill{display:block;overflow:hidden;aspect-ratio:3/2}
 .fv__h1{background:none;border:0;padding:0;color:var(--blue)}
 .fv__lead{background:none;border:0;padding:0;width:auto}
 .choice__k{background:none;border:0;padding:0;font-size:13px}
+/* 2026-12-09e 「仮」の印を一旦すべて隠す（オーナー指示）。HTMLの kari は残してあるので、このブロックを消せば印が戻る */
+.kari{background:none;text-decoration:none;padding:0}
+.kari__b,.kari__n{display:none}
+.karif{outline:0}
+.karif::after{content:none}
+.num.karif{padding-top:22px}
