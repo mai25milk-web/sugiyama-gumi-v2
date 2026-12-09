@@ -1533,3 +1533,28 @@ span.pol__ill,span.ill{display:block;overflow:hidden;aspect-ratio:3/2}
 .pol__rows{border-top:0}.pol__rows li:nth-child(-n+2){border-top:1px solid var(--line)}@media (max-width:900px){.pol__rows li:nth-child(2){border-top:0}}
 .js-work-only[hidden]{display:none!important}
 .pg-biz .form__next{border-radius:0;background:var(--bg);border:1px solid var(--line);box-shadow:none;font-weight:500;font-size:14px}
+/* 2026-12-09w トップのオープニング：足場が組み上がって社名の看板が上がり、幕が上に抜けてトップが出る（約3秒・タップで飛ばせる・同じ人には最初の1回だけ＝html.op-seen で出さない） */
+.op{position:fixed;inset:0;z-index:9999;background:#F3F3F3;display:grid;place-items:center;animation:opOut .7s cubic-bezier(.7,0,.2,1) 2.3s forwards;cursor:pointer}
+.op__sc{width:min(720px,88vw);overflow:visible}
+.op__sc *{transform-box:fill-box}
+.sc-post{fill:url(#gp);stroke:#1A1A1A;stroke-width:2.5;transform-origin:50% 100%;animation:scUp .35s cubic-bezier(.2,.8,.2,1) var(--d) both}
+.sc-base{fill:#5E6772;stroke:#1A1A1A;stroke-width:2;animation:scFade .3s var(--d) both}
+.sc-brace{stroke:#9EA6AF;stroke-width:7;stroke-linecap:round;stroke-dasharray:300;stroke-dashoffset:300;animation:scDraw .4s ease-out var(--d) forwards}
+.sc-plank{fill:url(#holes);stroke:#1A1A1A;stroke-width:2.5;animation:scDrop .35s cubic-bezier(.3,1.4,.5,1) var(--d) both}
+.sc-rail{fill:url(#gh);stroke:#1A1A1A;stroke-width:2.5;transform-origin:0 50%;animation:scSlide .35s ease-out var(--d) both}
+.sc-clamp{fill:#F2C200;stroke:#1A1A1A;stroke-width:2.5;transform-origin:50% 50%;animation:scPop .3s cubic-bezier(.3,1.6,.5,1) var(--d) both}
+.sc-sign{animation:scHoist .55s cubic-bezier(.2,.9,.3,1.15) var(--d) both}
+.sc-t1{font:900 64px "Zen Kaku Gothic New",sans-serif;fill:#1A1A1A;letter-spacing:.08em}
+.sc-t0{font-size:26px;font-weight:700}
+.sc-t2{font:600 20px Outfit,sans-serif;fill:#1F6FB5;letter-spacing:.2em}
+@keyframes scUp{from{transform:scaleY(0)}to{transform:none}}
+@keyframes scFade{from{opacity:0}to{opacity:1}}
+@keyframes scDraw{to{stroke-dashoffset:0}}
+@keyframes scDrop{from{opacity:0;transform:translateY(-30px)}to{opacity:1;transform:none}}
+@keyframes scSlide{from{transform:scaleX(0)}to{transform:none}}
+@keyframes scPop{from{transform:scale(0)}to{transform:none}}
+@keyframes scHoist{from{opacity:0;transform:translateY(-140px)}to{opacity:1;transform:none}}
+@keyframes opOut{to{transform:translateY(-100%);visibility:hidden}}
+@media (prefers-reduced-motion:reduce){.op{display:none}}
+.op-seen .op{display:none}
+.op.is-gone{display:none}
