@@ -1333,3 +1333,40 @@ span.pol__ill,span.ill{display:block;overflow:hidden;aspect-ratio:3/2}
 /* 2026-12-09f 縦長写真3枚の実績ページ（scaffold-01）：PCは3列 */
 @media (min-width:701px){.wphotos--3{grid-template-columns:repeat(3,1fr);gap:16px}}
 .wphotos--3 img.ph{aspect-ratio:3/4}
+/* 2026-12-09g 安全の4項目を足場の見た目に：支柱（縦パイプ）・手すり（横パイプ）・布板（穴あきの床）・クランプ（黄色の留め具）。札はメッシュシート */
+.pol__list::before{display:none}
+.pol__list{grid-template-columns:repeat(4,274px);gap:0;margin-top:110px}
+.pol__list li{padding:0 10px 0 22px}
+.pol__tile{border-radius:3px;background-image:repeating-linear-gradient(45deg,rgba(255,255,255,.07) 0 2px,transparent 2px 9px),repeating-linear-gradient(-45deg,rgba(255,255,255,.07) 0 2px,transparent 2px 9px)}
+/* 支柱：各ベイの左。行の右端だけ右にも */
+.pol__list li::before,.pol__list li:last-child p::after{content:"";position:absolute;top:-52px;width:12px;height:320px;border:2px solid var(--ink);border-radius:6px;background:linear-gradient(90deg,#B4BBC3,#F1F3F5 45%,#9EA6AF);z-index:2}
+.pol__list li::before{left:0}
+.pol__list li:last-child p::after{right:-12px;left:auto}
+/* 布板：支柱から支柱へ */
+.pol__list li::after,.pol__list li:not(:last-child)::after{content:"";display:block;position:absolute;left:6px;right:-6px;top:232px;width:auto;height:18px;border:2px solid var(--ink);border-radius:3px;background:radial-gradient(circle,#5E6772 2px,transparent 2.6px) 3px 50%/12px 100% repeat-x,#C9CED5;z-index:1}
+.pol__list li:last-child::after{right:-6px}
+/* 手すり */
+.pol__list p::before{content:"";position:absolute;left:6px;right:-6px;top:-30px;height:12px;border:2px solid var(--ink);border-radius:6px;background:linear-gradient(180deg,#B4BBC3,#F1F3F5 45%,#9EA6AF);z-index:1}
+/* クランプ（手すりの位置と、布板の位置） */
+.pol__tile::before,.pol__list li:last-child .pol__tile::after{content:"";position:absolute;top:-35px;width:22px;height:22px;border:2px solid var(--ink);border-radius:4px;background:var(--yel) radial-gradient(circle,var(--ink) 3px,transparent 3.6px);box-shadow:0 265px 0 -2px var(--yel),0 265px 0 0 var(--ink);z-index:3}
+.pol__tile::before{left:-27px}
+.pol__list li:last-child .pol__tile::after{right:-27px}
+.pol__list p{margin-top:52px}
+@media (max-width:1180px) and (min-width:901px){
+  .pol__list{grid-template-columns:repeat(4,1fr);gap:0;margin-left:12px;margin-right:12px}
+  .pol__list li:not(:last-child)::after{right:-6px}
+}
+@media (max-width:900px){
+  .pol__list{grid-template-columns:repeat(2,minmax(0,1fr));gap:64px 0;margin:72px 10px 0 0}
+  .pol__list li{padding:0 8px 0 18px}
+  .pol__list li::before,.pol__list li:nth-child(even) p::after{content:"";position:absolute;top:-40px;width:10px;height:226px;border:2px solid var(--ink);border-radius:5px;background:linear-gradient(90deg,#B4BBC3,#F1F3F5 45%,#9EA6AF);z-index:2}
+  .pol__list li:nth-child(even) p::after{right:-10px;left:auto}
+  .pol__list li::after,.pol__list li:nth-child(odd)::after,.pol__list li:nth-child(even)::after{display:block;left:5px;right:-5px;top:152px;width:auto;height:14px;border-radius:3px;background:radial-gradient(circle,#5E6772 1.6px,transparent 2.2px) 2px 50%/10px 100% repeat-x,#C9CED5;border:2px solid var(--ink)}
+  .pol__list p::before{left:5px;right:-5px;top:-24px;height:10px}
+  .pol__tile::before,.pol__list li:nth-child(even) .pol__tile::after{content:"";position:absolute;top:-28px;width:18px;height:18px;border:2px solid var(--ink);border-radius:4px;background:var(--yel) radial-gradient(circle,var(--ink) 2.4px,transparent 3px);box-shadow:0 178px 0 -2px var(--yel),0 178px 0 0 var(--ink);z-index:3}
+  .pol__tile::before{left:-22px}
+  .pol__list li:nth-child(even) .pol__tile::after{right:-22px;left:auto}
+  .pol__list li:last-child p::after{top:-40px;height:226px;width:10px}
+  .pol__list p{margin-top:36px}
+}
+@media (max-width:1180px) and (min-width:901px){.pol__tile{font-size:clamp(20px,2.2vw,26px);text-align:center;padding:0 8px}}
