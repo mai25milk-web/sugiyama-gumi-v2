@@ -1516,3 +1516,18 @@ span.pol__ill,span.ill{display:block;overflow:hidden;aspect-ratio:3/2}
 @media (max-width:900px){.pol__list+.fold-btn{display:flex;width:max-content;margin:44px auto 0}}
 /* 2026-12-09q スマホのトップ：最初の画面の2つのボタンが見えている間は、画面下の固定ボタンを隠す（黄・青が2つずつ並ばないように） */
 @media (max-width:900px){.fixbar{transition:transform .3s ease,opacity .3s ease}body.fixbar-off .fixbar{transform:translateY(130%);opacity:0;pointer-events:none}}
+/* 2026-12-09r 安全の取り組み：足場の絵の札をやめて、番号＋線のシンプルな一覧（A案）。PCは2列、スマホは1列 */
+.pol__rows{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:0 56px;max-width:1000px;margin:64px auto 0;text-align:left;border-top:1px solid var(--line)}
+.pol__rows li{display:grid;grid-template-columns:72px minmax(0,1fr);gap:0 16px;padding:28px 0;border-bottom:1px solid var(--line)}
+.pol__n{font-family:var(--en);font-weight:600;font-size:44px;line-height:1;color:var(--blue)}
+.pol__rows h3{font-family:var(--ja);font-size:22px;font-weight:700;line-height:1.4}
+.pol__rows p{font-size:15px;line-height:1.8;margin-top:8px;color:#333}
+.pol__rows .law{background:#fff;color:var(--blue);border:1px solid var(--blue);border-radius:3px;font-size:11px;padding:1px 6px}
+@media (max-width:900px){
+  .pol__rows{grid-template-columns:1fr;margin:32px 8px 0}
+  .pol__rows li{grid-template-columns:52px minmax(0,1fr);gap:0 10px;padding:20px 0}
+  .pol__n{font-size:32px}
+  .pol__rows h3{font-size:18px}
+  .pol__rows p{font-size:14px;margin-top:6px}
+}
+.pol__rows{border-top:0}.pol__rows li:nth-child(-n+2){border-top:1px solid var(--line)}@media (max-width:900px){.pol__rows li:nth-child(2){border-top:0}}
