@@ -1494,3 +1494,6 @@ span.pol__ill,span.ill{display:block;overflow:hidden;aspect-ratio:3/2}
 /* 2026-12-09n スマホFV：電話番号の行が下の帯と重なる→スマホは下の固定ボタンに「電話する」があるので出さない。高さは中身に合わせる */
 @media (max-width:900px){.fv--top .fvtel{display:none}.fv--top .fv__stage{height:calc(72px + 150 * var(--u) + 400px)}}
 @media (max-width:600px){.fv--top .fv__stage{height:calc(72px + 150 * var(--u) + 350px)}}@media (min-width:601px) and (max-width:900px){.fv--top .fv__stage{height:calc(72px + 150 * var(--u) + 270px)}}
+/* 2026-12-09o スマホのページ見出しの「相談・電話」ボタンは、画面下の固定ボタンと同じなので出さない（固定ボタンのないお問い合わせだけ残す） */
+@media (max-width:900px){body:not(.no-fixbar) .phead .btn-row{display:none}}
+@media (max-width:900px){.rfv--photo .btn-row .btn--o,.rfv--photo .kengaku{display:none}}
