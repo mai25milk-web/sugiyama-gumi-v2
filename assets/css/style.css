@@ -1491,3 +1491,6 @@ span.pol__ill,span.ill{display:block;overflow:hidden;aspect-ratio:3/2}
   .fv--top .choices{gap:10px}
 }
 @media (max-width:900px){.fv--top .fv__stage{height:calc(72px + 150 * var(--u) + 340px)}}
+/* 2026-12-09n スマホFV：電話番号の行が下の帯と重なる→スマホは下の固定ボタンに「電話する」があるので出さない。高さは中身に合わせる */
+@media (max-width:900px){.fv--top .fvtel{display:none}.fv--top .fv__stage{height:calc(72px + 150 * var(--u) + 400px)}}
+@media (max-width:600px){.fv--top .fv__stage{height:calc(72px + 150 * var(--u) + 350px)}}@media (min-width:601px) and (max-width:900px){.fv--top .fv__stage{height:calc(72px + 150 * var(--u) + 270px)}}
