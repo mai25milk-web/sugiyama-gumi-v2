@@ -1293,14 +1293,11 @@ span.pol__ill,span.ill{display:block;overflow:hidden;aspect-ratio:3/2}
 .fv__frame--3 .fv__clip img{object-position:20% center}
 .fv__lead{width:fit-content;max-width:100%;background:#fff;border:2px solid var(--ink);border-radius:4px;padding:10px 16px;line-height:1.9}
 .fv__lead .hl{display:block;margin:0!important}
-/* 2026-12-09b FV（PC）：大きな写真1枚＋文字とボタンを最初の画面に収める */
+@media (min-width:901px) and (max-width:1180px){.choice__m,.choice--b .choice__m{white-space:nowrap;letter-spacing:0;font-size:15px}}
+/* 2026-12-09c FV（PC）：左に文字とボタン、右に現場写真の窓3枚（前の窓の形を右半分に縮めた） */
 @media (min-width:901px){
   .fv__stage{height:clamp(640px,100svh,860px)}
-  .fv__cloud,.fv__orn,.fv__frame--1,.fv__frame--3,.fv__en,.fv__scroll{display:none}
-  .fv__frame--2{left:auto;right:0;top:16px;bottom:32px;width:min(52%,760px);aspect-ratio:auto;translate:0 calc(var(--p) * -120px)}
-  .fv__frame--2 .fv__clip{padding:14px;clip-path:polygon(0 5%,100% 0,100% 95%,0 100%)}
-  .fv__frame--2 .fv__clip img{clip-path:polygon(0 5%,100% 0,100% 95%,0 100%);object-position:30% center}
-  .fv__copy{left:clamp(24px,5vw,80px);top:24px;width:min(600px,calc(48% - clamp(24px,5vw,80px) - 24px))}
+  .fv__copy{left:clamp(24px,5vw,80px);top:24px;width:min(600px,calc(47% - clamp(24px,5vw,80px) - 16px))}
   .fv__catch{font-size:clamp(34px,3.6vw,54px);gap:10px;margin-top:14px;line-height:1.35}
   .fv__lead{margin-top:18px;font-size:15px}
   .choices{grid-template-columns:1fr 1fr;margin-top:20px}
@@ -1309,6 +1306,17 @@ span.pol__ill,span.ill{display:block;overflow:hidden;aspect-ratio:3/2}
   .choice__s{font-size:12px;margin-top:4px}
   .choice__ar{width:34px;height:34px}
   .fvtel{margin-top:14px}
+  .fv__frame--1{left:48%;top:150px;width:21%;aspect-ratio:402/492}
+  .fv__frame--2{left:64%;top:16px;width:22%;aspect-ratio:492/622}
+  .fv__frame--3{left:80.5%;top:200px;width:22%;aspect-ratio:442/542}
+  .fv__frame--1 .fv__clip img{object-position:70% center}
+  .fv__frame--2 .fv__clip img{object-position:30% center}
+  .fv__frame--3 .fv__clip img{object-position:45% center}
+  .fv__clip{padding:clamp(8px,.8vw,12px)}
+  .fv__cloud--1{left:50%;top:70px;width:calc(150 * var(--u))}
+  .fv__cloud--2{left:87%;top:120px;width:calc(130 * var(--u))}
+  .fv__cloud--3,.fv__orn--1,.fv__orn--2,.fv__en,.fv__scroll{display:none}
+  .fv__orn--3{left:58%;top:auto;bottom:24px;width:calc(90 * var(--u))}
+  .fv__orn--4{left:92%;top:auto;bottom:10px;width:calc(70 * var(--u))}
 }
 @media (min-width:901px) and (max-width:1180px){.choice__s{display:none}.choice{min-height:60px}}
-@media (min-width:901px) and (max-width:1180px){.choice__m,.choice--b .choice__m{white-space:nowrap;letter-spacing:0;font-size:15px}}
