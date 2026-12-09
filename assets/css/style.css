@@ -1514,3 +1514,5 @@ span.pol__ill,span.ill{display:block;overflow:hidden;aspect-ratio:3/2}
   .orn:not(.fv__orn){display:none!important}
 }
 @media (max-width:900px){.pol__list+.fold-btn{display:flex;width:max-content;margin:44px auto 0}}
+/* 2026-12-09q スマホのトップ：最初の画面の2つのボタンが見えている間は、画面下の固定ボタンを隠す（黄・青が2つずつ並ばないように） */
+@media (max-width:900px){.fixbar{transition:transform .3s ease,opacity .3s ease}body.fixbar-off .fixbar{transform:translateY(130%);opacity:0;pointer-events:none}}

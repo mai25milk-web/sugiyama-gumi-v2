@@ -282,3 +282,13 @@ function initEntryType(f) {
     el.insertAdjacentElement('afterend', b);
   });
 })();
+
+/* 2026-12-09q トップの最初のボタンが画面に残っている間は、画面下の固定ボタンを隠す */
+(function () {
+  var c = document.querySelector('.fv--top .choices'); if (!c) return;
+  var tick = false;
+  function upd() { tick = false; document.body.classList.toggle('fixbar-off', c.getBoundingClientRect().bottom > 0); }
+  window.addEventListener("scroll", upd, { passive: true });
+  window.addEventListener('resize', upd);
+  upd();
+})();
