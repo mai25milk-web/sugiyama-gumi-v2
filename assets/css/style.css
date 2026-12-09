@@ -1453,3 +1453,33 @@ span.pol__ill,span.ill{display:block;overflow:hidden;aspect-ratio:3/2}
 .pg-biz .form__after{margin:0;padding:0 24px 28px;text-align:center;font-size:14px}
 .pg-biz .telbox{border-radius:0;border-width:1px;border-color:#C8CDD3}
 @media (max-width:900px){.pg-biz fieldset.field>.field__l{width:calc(100% + 32px);box-sizing:border-box}}
+/* 2026-12-09l 会社概要もかっちり（pg-biz2：見出しは下線、表は左にグレーの項目名、角丸なし） */
+.pg-biz2 .label{font-size:13px;font-weight:700;letter-spacing:.2em;color:var(--blue);-webkit-text-stroke:0;margin-bottom:10px}
+.pg-biz2 .sec-head{margin-bottom:32px}
+.pg-biz2 .h2{display:block;background:none;border:0;border-bottom:2px solid var(--ink);border-radius:0;padding:0 0 14px;font-size:26px;font-weight:700;letter-spacing:.04em}
+.pg-biz2 .tbl{border:0;border-top:2px solid var(--ink);border-radius:0}
+.pg-biz2 .tbl th,.pg-biz2 .tbl td{padding:18px 24px;border-bottom:1px solid #DDE1E5;font-size:15px}
+.pg-biz2 .tbl tr:last-child th,.pg-biz2 .tbl tr:last-child td{border-bottom:1px solid #DDE1E5}
+.pg-biz2 .tbl th{width:220px;background:#F3F5F7;color:var(--ink);font-size:14px}
+.pg-biz2 .history{border:0;border-top:2px solid var(--ink);border-radius:0;padding:0;gap:0}
+.pg-biz2 .history::before{display:none}
+.pg-biz2 .history li{position:relative;padding:18px 24px 18px 244px;border-bottom:1px solid #DDE1E5;min-height:62px}
+.pg-biz2 .history li::before{display:none}
+.pg-biz2 .history time{position:absolute;left:0;top:0;bottom:0;width:220px;padding:18px 24px;background:#F3F5F7;color:var(--ink);font-size:15px}
+
+
+.pg-biz2 .mapbox,.pg-biz2 .ph32,.pg-biz2 .ph32 img{border-radius:0;border-width:1px}
+.pg-biz2 .kv{gap:0;border-top:2px solid var(--ink)}
+.pg-biz2 .kv>div{border:0;border-bottom:1px solid #DDE1E5;border-radius:0;background:#fff}
+.pg-biz2 .ccard{border-radius:0}
+.pg-biz2 .mcard{border-radius:0;border-width:1px}
+.pg-biz2 .chips a{border-radius:2px;border-width:1px}
+.pg-biz2 .phead__h1{font-size:34px}
+@media (max-width:900px){
+  .pg-biz2 .tbl th{width:96px;padding:14px 12px;font-size:13px}
+  .pg-biz2 .tbl td{padding:14px 12px;font-size:14px}
+  .pg-biz2 .history li{padding:14px 12px 14px 108px}
+  .pg-biz2 .history time{width:96px;padding:14px 12px;font-size:13px}
+  .pg-biz2 .h2{font-size:21px}
+}
+@media (max-width:900px){.pg-biz2 .tbl th{width:auto;padding:10px 12px;border-bottom:0}}
