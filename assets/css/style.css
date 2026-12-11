@@ -1570,3 +1570,19 @@ span.pol__ill,span.ill{display:block;overflow:hidden;aspect-ratio:3/2}
   .tbl--biz th{width:auto;padding:10px 12px;border-bottom:0;font-size:13px}
   .tbl--biz td{padding:14px 12px;font-size:14px}
 }
+/* 2026-12-11b 採用ページ「よくある質問」をかっちり（角丸の箱をやめ、上に黒線・行は細線区切り。Q/Aは四角、黄色をやめる） */
+.faq{gap:0;border-top:2px solid var(--ink)}
+.faq details{border:0;border-bottom:1px solid #DDE1E5;border-radius:0;background:#fff}
+.faq summary{font-family:"Noto Sans JP",sans-serif;font-weight:700;font-size:16px;min-height:60px;padding:12px 20px}
+.faq .qa{border-radius:0;border:0;width:32px;height:32px;font-size:15px;background:var(--ink);color:#fff}
+.faq .qa--a{background:var(--blue)}
+.faq__a{grid-template-columns:32px 1fr;padding:0 20px 22px;font-size:15px}
+.faq summary{grid-template-columns:32px 1fr 24px}
+.faq .plus{font-size:22px;color:var(--ink)}
+#faq .h3sec{display:block;background:none;border:0;border-left:5px solid var(--blue);border-radius:0;padding:0 0 0 14px;font-family:"Noto Sans JP",sans-serif;font-size:22px;font-weight:700}
+@media (max-width:900px){
+  .faq summary{grid-template-columns:28px 1fr 20px;padding:12px 12px;font-size:15px}
+  .faq .qa{width:28px;height:28px;font-size:14px}
+  .faq__a{grid-template-columns:28px 1fr;padding:0 12px 18px;font-size:14px}
+  #faq .h3sec{font-size:19px;padding-left:12px;border-left-width:4px}
+}
