@@ -1610,3 +1610,11 @@ span.pol__ill,span.ill{display:block;overflow:hidden;aspect-ratio:3/2}
   .why .lcard{grid-template-columns:48px minmax(0,1fr);padding:20px 0}
   .why .lcard .cards3__n{font-size:24px}
 }
+/* 2026-12-18c トップFVの2つのボタン（案B）：角を立てる・影と丸い矢印をやめる。目立たせる色は「採用情報を見る」（黄）だけ、「工事の相談をする」は白地＋細い線 */
+.choice{border-radius:0;box-shadow:none;border-width:1px}
+.choice--w{box-shadow:none}
+.choice--w:active{translate:0 0;box-shadow:none}
+.choice__ar,.choice--b .choice__ar{width:auto;height:auto;border-radius:0;background:none;color:inherit}
+.choice--b{background:#fff;color:var(--ink);border-color:var(--ink)}
+.choice--b:hover{background:#F4F4F4}
+.choice--b .choice__s{color:var(--gray)}
