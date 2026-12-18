@@ -1641,3 +1641,14 @@ body:not(.pg-biz) .phead__h1{display:block;background:none;border:0;border-radiu
 .hd__contact:hover{background:#F4F4F4}
 /* 2026-12-18h 杉山組を知る「代表あいさつ」：写真を外したので1列に */
 .greet{grid-template-columns:minmax(0,1fr)}
+/* 2026-12-18i 丸を役割で分ける（オーナー「それで全体にそろえて」）
+   押すもの＝四角／円の矢印＝矢印だけ／カード・写真・札＝6px／FVの写真の額・イラスト・ロゴの板は今のまま */
+.btn,.ft__btn,.fixbar a,.hd__tel-sp,.chips a,.morelinks a{border-radius:0;box-shadow:none}
+.btn--y{box-shadow:none}
+.btn .ar,.btn--y .ar,.btn--b .ar,.tlink .ar,.morelinks .ar,.btn[aria-disabled="true"] .ar,.btn:disabled .ar{background:none;color:inherit;border-radius:0;padding:4px}
+.safety5__item,.work,.kv>div,.payrows>div,.article,.card__body,.ccus,.ct__card,.greet,.lcard,.mcard,.msg,.news__item,.num,.photo,.pol__panel,.svc__photo,.svcx__img,.wcard__body,.policy,.imgx img,.kp,.ph,.lic6 img,.wcard__ph,.work__ph,.smap li,.steps-v li,.flow4 li,.flow li,.appeal3 li,.day6 li,.lic5 li,.badge,.cat,.ill,.law,.ph32,.pol__ill,.tools,.tbl:not(.tbl--biz){border-radius:6px}
+.card__tab{border-radius:6px 6px 0 0}
+.rec__ph{border-radius:0 6px 6px 0}.rec__ph+.rec__ph{border-radius:6px}
+.day6__no{border-radius:6px 0 6px 0}
+@media (max-width:900px){.rec__ph:nth-child(3){border-radius:6px 0 0 6px}.day6__no{border-radius:6px 0 6px 0}}
+.work,img.ph,.imgx img,.kp,.work__ph,.lcard,.flow li,body:not(.pg-biz2) .mcard{border-radius:6px!important}
