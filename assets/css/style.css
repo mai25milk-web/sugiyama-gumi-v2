@@ -1618,3 +1618,10 @@ span.pol__ill,span.ill{display:block;overflow:hidden;aspect-ratio:3/2}
 .choice--b{background:#fff;color:var(--ink);border-color:var(--ink)}
 .choice--b:hover{background:#F4F4F4}
 .choice--b .choice__s{color:var(--gray)}
+/* 2026-12-18d 見出しの白い箱をやめる（文字だけ）。残すのはトップと採用ページの最初の画面のキャッチ（.fv__catch・.rfv__catch）とボタンだけ */
+.h2,.boxh,.h3sec{display:block;background:none;border:0;border-radius:0;padding:0}
+.vbox{background:none;border:0;border-radius:0;padding:0}
+body:not(.pg-biz) .phead__h1{display:block;background:none;border:0;border-radius:0;padding:0}
+.phead__h1 .phead__sub,.h2__sub{border-top:0;padding-top:0;margin-top:8px}
+@media (max-width:900px){.h3sec{padding:0}}
+.msg__h3,.job-key{background:none;border:0;border-radius:0;padding:0}
