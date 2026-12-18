@@ -1628,3 +1628,7 @@ body:not(.pg-biz) .phead__h1{display:block;background:none;border:0;border-radiu
 /* 2026-12-18e トップFVのキャッチ（案3）：箱をやめ、文字を2割大きく、2行目「技術と判断力。」を青に */
 .fv__catch span{background:none;border:0;border-radius:0;padding:0;font-size:1.22em}
 .fv__catch span:nth-child(2){color:var(--blue)}
+/* 2026-12-18f FVボタンをボタン名だけに（上の小見出し・下の説明を外した）。高さを詰める */
+.choice{min-height:72px}
+.choice__wrap{gap:0}
+@media (max-width:900px){.choice{min-height:60px}}
