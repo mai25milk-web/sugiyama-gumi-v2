@@ -1639,3 +1639,5 @@ body:not(.pg-biz) .phead__h1{display:block;background:none;border:0;border-radiu
 .hd__apply,.hd__contact{border-radius:0;border:1px solid var(--ink)}
 .hd__contact{background:#fff;color:var(--ink)}
 .hd__contact:hover{background:#F4F4F4}
+/* 2026-12-18h 杉山組を知る「代表あいさつ」：写真を外したので1列に */
+.greet{grid-template-columns:minmax(0,1fr)}
