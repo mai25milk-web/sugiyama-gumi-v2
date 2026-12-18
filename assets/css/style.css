@@ -1591,3 +1591,22 @@ span.pol__ill,span.ill{display:block;overflow:hidden;aspect-ratio:3/2}
   .fold-btn{padding:0;border:0;border-radius:0;background:none;color:var(--blue);font-weight:700;font-size:14px;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
   .fold-btn::after{width:6px;height:6px;border-width:0 1.5px 1.5px 0}
 }
+/* 2026-12-18b 選ばれる理由：箱をやめる（案B：左に見出し・右に線で区切った一覧。安全の取り組みと同じ形） */
+.why .wrap{display:grid;grid-template-columns:340px minmax(0,1fr);column-gap:64px;align-items:start}
+.why .sec-head{margin:0}
+.why .label{display:none}
+.why .h2{display:block;background:none;border:0;border-radius:0;padding:0;font-size:40px;line-height:1.4}
+.why .cards3{display:block;margin:0;border-top:1px solid var(--ink)}
+.why .lcard{display:grid!important;grid-template-columns:72px minmax(0,1fr);column-gap:16px;row-gap:8px;padding:28px 0;background:none;border:0;border-bottom:1px solid #9AA0A6;border-radius:0;box-shadow:none}
+.why .lcard .cards3__n{grid-row:1/span 3;font-family:var(--en);font-size:32px;font-weight:600;line-height:1.2;color:var(--blue)}
+.why .lcard>:not(.cards3__n){grid-column:2}
+.why .lcard h3{margin:0}
+.why .lcard .tlink{min-height:0;margin-top:4px}
+.why .wrap>.more{grid-column:2;text-align:left!important;margin-top:28px!important}
+@media (max-width:900px){
+  .why .wrap{display:block}
+  .why .sec-head{margin-bottom:24px}
+  .why .h2{font-size:28px}
+  .why .lcard{grid-template-columns:48px minmax(0,1fr);padding:20px 0}
+  .why .lcard .cards3__n{font-size:24px}
+}
