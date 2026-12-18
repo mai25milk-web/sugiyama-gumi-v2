@@ -1652,3 +1652,12 @@ body:not(.pg-biz) .phead__h1{display:block;background:none;border:0;border-radiu
 .day6__no{border-radius:6px 0 6px 0}
 @media (max-width:900px){.rec__ph:nth-child(3){border-radius:6px 0 0 6px}.day6__no{border-radius:6px 0 6px 0}}
 .work,img.ph,.imgx img,.kp,.work__ph,.lcard,.flow li,body:not(.pg-biz2) .mcard{border-radius:6px!important}
+/* 2026-12-18j 代表の署名を手書き画像に（杉山組を知る・採用） */
+.sign-img{display:block;width:min(100%,440px);height:auto;mix-blend-mode:multiply}
+.msg__sign .sign-img{margin-left:auto}
+@media (max-width:900px){.sign-img{width:min(100%,300px)}}
+.sign-img{filter:brightness(1.08) contrast(1.15)}
+.sign .sign-img{width:min(100%,480px)}
+/* 円の▶（.arrow-link）も矢印だけに */
+.arrow-link::after,.pill-btn::after{width:20px;height:20px;border-radius:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M4 10h11M11 5l5 5-5 5' fill='none' stroke='%231F6FB5' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/20px no-repeat}
+.greet .sign-img{max-width:none}
