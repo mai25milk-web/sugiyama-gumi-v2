@@ -1661,3 +1661,6 @@ body:not(.pg-biz) .phead__h1{display:block;background:none;border:0;border-radiu
 /* 円の▶（.arrow-link）も矢印だけに */
 .arrow-link::after,.pill-btn::after{width:20px;height:20px;border-radius:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M4 10h11M11 5l5 5-5 5' fill='none' stroke='%231F6FB5' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/20px no-repeat}
 .greet .sign-img{max-width:none}
+/* 2026-12-18l 選ばれる理由：青を減らす（見出しは黒、青は番号とリンクだけ）。下線の端が丸くなっていたのを直す */
+.why .lcard h3{color:var(--ink)}
+.why .lcard{border-radius:0!important}
