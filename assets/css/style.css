@@ -1632,3 +1632,10 @@ body:not(.pg-biz) .phead__h1{display:block;background:none;border:0;border-radiu
 .choice{min-height:72px}
 .choice__wrap{gap:0}
 @media (max-width:900px){.choice{min-height:60px}}
+/* 2026-12-18g ヘッダー案2：メニューと電話は文字だけ（枠なし）。囲むのは「応募する」（黄）と「工事のご依頼・お見積り」（白地＋1px線）だけ。角は立てる */
+.hd__nav{border:0;background:none;padding:0 8px;gap:28px}
+.hd__tel{background:none;color:var(--ink);padding:0 8px;border-radius:0}
+.hd__tel small{color:#555}
+.hd__apply,.hd__contact{border-radius:0;border:1px solid var(--ink)}
+.hd__contact{background:#fff;color:var(--ink)}
+.hd__contact:hover{background:#F4F4F4}
