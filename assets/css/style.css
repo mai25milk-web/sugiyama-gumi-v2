@@ -1664,3 +1664,18 @@ body:not(.pg-biz) .phead__h1{display:block;background:none;border:0;border-radiu
 /* 2026-12-18l 選ばれる理由：青を減らす（見出しは黒、青は番号とリンクだけ）。下線の端が丸くなっていたのを直す */
 .why .lcard h3{color:var(--ink)}
 .why .lcard{border-radius:0!important}
+/* 2026-12-18m 採用ページの最初の画面（案2）：写真の上ではメニューを白文字、目次は写真の下の白い帯に1列 */
+.pg-rec .hd:not(.is-scrolled) .hd__nav a,.pg-rec .hd:not(.is-scrolled) .hd__tel{color:#fff}
+.pg-rec .hd:not(.is-scrolled) .hd__tel small{color:#DDD}
+.pg-rec .hd:not(.is-scrolled) .hd__nav a[aria-current="page"]{color:#fff}
+.pg-rec .hd:not(.is-scrolled) .hd__nav a::after{background:#fff}
+.rfv--photo{padding-top:calc(var(--hd) + 16px);padding-bottom:48px}
+@media (min-width:1181px){.rfv--photo .bigen{font-size:150px}}
+.rfv--photo .rfv__ttl{margin-top:8px}
+.chipbar{background:#fff;border-bottom:1px solid #DDE1E5}
+.chipbar .chips{margin:0;padding:14px 0;flex-wrap:nowrap;overflow-x:auto}
+.chipbar .chips a{height:38px;padding:0 12px;font-size:13px}
+@media (max-width:900px){
+  .pg-rec .hd:not(.is-scrolled) .hd__nav a,.pg-rec .hd:not(.is-scrolled) .hd__tel{color:inherit}
+  .chipbar .chips{margin-inline:-20px;padding:12px 20px}
+}
