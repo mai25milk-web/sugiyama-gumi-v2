@@ -1691,3 +1691,15 @@ body:not(.pg-biz) .phead__h1{display:block;background:none;border:0;border-radiu
 /* 2026-12-19b トップ採用欄の縦見出しは写真に重なるので、白い地を敷く（枠線・角丸なし） */
 .rec__vbox{background:#fff;padding:12px 10px;border:0;border-radius:0}
 @media (max-width:900px){.rec__vbox{padding:4px 10px}}
+
+/* 2026-12-19c トップCONTACT：色の帯・回る丸をやめ、見出しは黒、カードの箱をやめて上の線と縦線で2つに分ける（ボタンの黄・青はそのまま） */
+.ct__card::before{display:none}
+.ct__card h3{color:var(--ink)}
+.ct__badge{display:none}
+.ct__cards{gap:0}
+.ct__card{background:none;border:0;border-top:2px solid var(--ink);border-radius:0!important;padding:32px 40px 8px}
+.ct__card+.ct__card{border-left:1px solid #C9CDD2}
+@media (max-width:900px){
+  .ct__card{padding:28px 0 8px}
+  .ct__card+.ct__card{border-left:0;border-top:1px solid #C9CDD2;margin-top:24px}
+}
