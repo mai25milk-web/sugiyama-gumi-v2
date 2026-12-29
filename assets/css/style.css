@@ -1712,3 +1712,6 @@ body:not(.pg-biz) .phead__h1{display:block;background:none;border:0;border-radiu
 @media (max-width:900px){.sec.bg-gray{padding-top:calc(64px + 3vw);padding-bottom:calc(64px + 3vw)}}
 /* 選ばれる理由の番号も黒に（青はリンクだけ） */
 .why .lcard .cards3__n,.why .cards3__n{color:var(--ink)}
+
+/* 2026-12-30a 1日の流れを4つに（PCは4つ横並び） */
+@media(min-width:1101px){.day6--4{grid-template-columns:repeat(4,1fr)}}
