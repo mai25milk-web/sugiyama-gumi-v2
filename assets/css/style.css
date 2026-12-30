@@ -1715,3 +1715,6 @@ body:not(.pg-biz) .phead__h1{display:block;background:none;border:0;border-radiu
 
 /* 2026-12-30a 1日の流れを4つに（PCは4つ横並び） */
 @media(min-width:1101px){.day6--4{grid-template-columns:repeat(4,1fr)}}
+
+/* 2026-12-30b かっこの中で折り返さない */
+.nowrap{white-space:nowrap}

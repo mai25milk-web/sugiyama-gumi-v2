@@ -250,8 +250,8 @@ function entryRules(f) {
 // ご用件：?type=visit / ?type=question で選んだ状態にする。見学の希望日は「職場見学をしたい」のときだけ出す。送信ボタンの上の1行を切り替える
 function initEntryType(f) {
   var lines = {
-    apply: '送ると、杉山組から面接の日を決める連絡が届きます。',
-    visit: '送ると、杉山組から見学の日を決める連絡が届きます。'
+    apply: '送信後、担当より面接日のご連絡をいたします。',
+    visit: '送信後、担当より見学日のご連絡をいたします。'
   };
   var m = location.search.match(/[?&]type=(visit|question|apply)/);
   if (m) { var r = f.querySelector('[name="type"][value="' + m[1] + '"]'); if (r) r.checked = true; }
