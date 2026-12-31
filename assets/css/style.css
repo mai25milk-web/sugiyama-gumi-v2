@@ -1718,3 +1718,17 @@ body:not(.pg-biz) .phead__h1{display:block;background:none;border:0;border-radiu
 
 /* 2026-12-30b かっこの中で折り返さない */
 .nowrap{white-space:nowrap}
+
+/* 2026-12-30c 小さいスマホで見出しの右端が切れないように（左の余白もそろえる） */
+@media (max-width:900px){
+  .svc .vbox,.works .vbox,.msg__text .vbox{padding-left:0;padding-right:0}
+  .svc .vbox{font-size:min(26px,calc((100vw - 40px) / 13.9))}
+  .msg__text .vbox{font-size:min(24px,6.8vw)}
+}
+
+/* 2026-12-31 小さいスマホで代表の理念の見出しと文が右にはみ出さないように */
+@media (max-width:900px){
+  .msg__body>*{max-width:100%}
+  .msg__text .msg__vbox{font-size:min(24px,calc((100vw - 94px) / 13.8))}
+}
+@media (max-width:340px){.label{font-size:29px!important}}
